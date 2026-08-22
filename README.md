@@ -11,12 +11,10 @@ pip3 install flask
 ```
 or install the requirement.txt
 
-### Step 2: Download 2 video folders to the project directory
+### Step 2: Get the video folders
 
-- **baseline** (baseline videos): https://drive.google.com/drive/u/0/folders/1Is7a9dDQXhR3dHssEbl8IRQCqxlQ7I10
-- **emotion** (emotion videos): https://drive.google.com/drive/u/0/folders/1z0erd_B68YaWhtqlbaCCz_cEzgrHNpal
-
-and unzip if they are zipped.
+- Download this foler: https://drive.google.com/drive/folders/1uc8SzfgrQgP2W8SI6QaFX0bEGfbqLs6P?usp=sharing to the project directory
+- Unzip it to extract **baseline** and **emotion** folders inside.
 
 The project directory needs to look like this:
 
