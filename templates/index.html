@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>RoEmo Experiment</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <!-- ============ INTRO SCREEN ============ -->
+  <section id="screen-intro" class="screen active">
+    <div class="card">
+      <h1>RoEmo Emotion Experiment</h1>
+      <p class="desc">
+        Thank you for joining!
+      </p>
+      <p class="desc">
+        In the experiment, You will complete 18 trials,
+        and each trial follows the same order:
+      </p>
+      <ul class="desc-list">
+        <li>A short (~15 second) calming baseline video</li>
+        <li>A longer (~1&ndash;2 minute) movie clip</li>
+        <li>A self-assessment questionnaire</li>
+      </ul>
+      <p class="desc">
+        The movie clips may come from a range of genres, including but not limited to
+        romance, drama, horror, action, and thriller.
+      </p>
+      <label for="participant-first-name">Participant First Name</label>
+      <input id="participant-first-name" type="text" placeholder="e.g. Jane" autocomplete="given-name">
+
+      <label for="participant-last-name">Participant Last Name</label>
+      <input id="participant-last-name" type="text" placeholder="e.g. Doe" autocomplete="family-name">
+
+      <label class="section-label">Gender</label>
+      <div class="radio-group" id="gender-options">
+        <label><input type="radio" name="gender" value="F"> Female</label>
+        <label><input type="radio" name="gender" value="M"> Male</label>
+        <label><input type="radio" name="gender" value="Non-Binary"> Non-Binary</label>
+      </div>
+
+      <label for="participant-age">Age</label>
+      <input id="participant-age" type="text" placeholder="e.g. 25" autocomplete="off">
+
+      <label class="section-label">Health Condition</label>
+      <div class="radio-group" id="health-options">
+        <label><input type="radio" name="health" value="Good Health"> Good Health</label>
+        <label><input type="radio" name="health" value="Heart condition"> Have a heart condition</label>
+        <label><input type="radio" name="health" value="Respiratory condition"> Have a respiratory condition</label>
+        <label><input type="radio" name="health" value="Other"> Other</label>
+      </div>
+      <input id="health-other-text" type="text" class="hidden" placeholder="Please specify">
+
+      <label class="section-label">Did you consume either: Caffeine, Nicotine, Alcohol, or other addictive substances within 1 hour before this session?</label>
+      <div class="radio-group" id="substance-options">
+        <label><input type="radio" name="substance" value="Yes"> Yes</label>
+        <label><input type="radio" name="substance" value="No"> No</label>
+      </div>
+      <input id="substance-detail-text" type="text" class="hidden" placeholder="Please specify what and roughly how long ago">
+
+      <label class="checkbox-row">
+        <input id="fullscreen-toggle" type="checkbox" checked>
+        Play videos in fullscreen
+      </label>
+
+      <button id="btn-start" class="btn-primary">Start Experiment</button>
+      <p id="init-warning" class="warning hidden"></p>
+    </div>
+  </section>
+
+  <!-- ============ TRIAL SCREEN ============ -->
+  <section id="screen-trial" class="screen">
+    <button id="btn-quit" class="btn-quit">Quit Experiment</button>
+    <div class="progress">Trial <span id="trial-current">1</span> / <span id="trial-total">18</span></div>
+
+    <div id="video-stage">
+      <div id="fixation" class="fixation hidden">+</div>
+      <video id="video-player" playsinline></video>
+    </div>
+
+    <div id="rating-panel" class="hidden">
+      <h2>How did that clip make you feel?</h2>
+
+      <div class="rating-block">
+        <div class="rating-label">Emotion Label</div>
+        <p class="rating-description" id="emotion-description"></p>
+        <div id="emotion-options" class="emotion-grid"></div>
+      </div>
+
+      <div id="sliders-container"></div>
+
+      <button id="btn-next" class="btn-primary" disabled>Next</button>
+    </div>
+  </section>
+
+  <!-- ============ END SCREEN ============ -->
+  <section id="screen-end" class="screen">
+    <div class="card">
+      <h1 id="end-heading">Thank you for participating in our experiment!</h1>
+      <p id="end-desc" class="desc">You've completed all 18 trials. Your responses have been saved.</p>
+      <p id="save-status"></p>
+    </div>
+  </section>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

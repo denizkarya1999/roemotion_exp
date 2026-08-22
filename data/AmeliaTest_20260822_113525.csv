@@ -1,0 +1,19 @@
+participant,gender,age,health_condition,substance_use_within_1hr,substance_use_detail,trial_number,baseline_video,main_video,emotion_label,arousal,valence,dominance,predictability,familiarity,trial_start_time,trial_end_time
+Amelia Test,F,24,Good Health,No,,1,baseline/baseline6_blue.mp4,emotion/v18_neutral_accuweathernewyork.mp4,neutral,5,5,5,5,1,2026-08-22T15:01:38.840Z,2026-08-22T15:03:00.758Z
+Amelia Test,F,24,Good Health,No,,2,baseline/baseline6_blue.mp4,emotion/v16_sadness_thethinredline(2).mp4,sadness,4,2,4,1,1,2026-08-22T15:03:00.758Z,2026-08-22T15:05:44.108Z
+Amelia Test,F,24,Good Health,No,,3,baseline/baseline3_yellow.mp4,emotion/v17_sadness_americanhistoryx.mp4,sadness,7,1,3,2,1,2026-08-22T15:05:44.108Z,2026-08-22T15:08:28.339Z
+Amelia Test,F,24,Good Health,No,,4,baseline/baseline2_abstractshape.mp4,emotion/v01_disgust_hannibal.mp4,disgust,9,1,1,1,1,2026-08-22T15:08:28.339Z,2026-08-22T15:10:18.596Z
+Amelia Test,F,24,Good Health,No,,5,baseline/baseline1_colorbars.mp4,emotion/v12_fear_theshining(1).mp4,fear;anxiety,8,1,3,3,1,2026-08-22T15:10:18.596Z,2026-08-22T15:12:12.536Z
+Amelia Test,F,24,Good Health,No,,6,baseline/baseline3_yellow.mp4,emotion/v20_neutral_weatherdetroit.mp4,neutral,5,5,5,5,1,2026-08-22T15:12:12.536Z,2026-08-22T15:13:23.966Z
+Amelia Test,F,24,Good Health,No,,7,baseline/baseline2_abstractshape.mp4,emotion/v19_neutral_weatherdallas.mp4,neutral,5,5,5,5,3,2026-08-22T15:13:23.966Z,2026-08-22T15:14:24.395Z
+Amelia Test,F,24,Good Health,No,,8,baseline/baseline5_green.mp4,emotion/v08_joy_loveactually(2).mp4,joy,6,7,7,7,5,2026-08-22T15:14:24.396Z,2026-08-22T15:15:23.319Z
+Amelia Test,F,24,Good Health,No,,9,baseline/baseline6_blue.mp4,emotion/v02_anger_sadness_thepianist.mp4,sadness,6,1,1,3,2,2026-08-22T15:15:23.320Z,2026-08-22T15:17:16.434Z
+Amelia Test,F,24,Good Health,No,,10,baseline/baseline5_green.mp4,emotion/v05_amusement_mrbeanholiday(2).mp4,joy;amusement,6,9,7,4,4,2026-08-22T15:17:16.434Z,2026-08-22T15:19:39.297Z
+Amelia Test,F,24,Good Health,No,,11,baseline/baseline2_abstractshape.mp4,emotion/v13_fear_theshining(2).mp4,anxiety;fear,6,3,4,3,2,2026-08-22T15:19:39.297Z,2026-08-22T15:20:57.562Z
+Amelia Test,F,24,Good Health,No,,12,baseline/baseline4_pink.mp4,emotion/v07_joy_loveactually(1).mp4,joy;amusement,9,9,9,6,4,2026-08-22T15:20:57.563Z,2026-08-22T15:23:21.047Z
+Amelia Test,F,24,Good Health,No,,13,baseline/baseline4_pink.mp4,emotion/v09_joy_thethinredline(1).mp4,joy,6,7,8,4,2,2026-08-22T15:23:21.048Z,2026-08-22T15:24:38.476Z
+Amelia Test,F,24,Good Health,No,,14,baseline/baseline1_colorbars.mp4,emotion/v06_amusement_killbillvol1.mp4,amusement,7,6,6,5,3,2026-08-22T15:24:38.476Z,2026-08-22T15:26:59.938Z
+Amelia Test,F,24,Good Health,No,,15,baseline/baseline1_colorbars.mp4,emotion/v10_joy_funnycats.mp4,amusement;joy,7,8,6,1,1,2026-08-22T15:26:59.939Z,2026-08-22T15:29:09.329Z
+Amelia Test,F,24,Good Health,No,,16,baseline/baseline5_green.mp4,emotion/v04_amusement_mrbeanholiday(1).mp4,joy;amusement,7,7,7,7,5,2026-08-22T15:29:09.329Z,2026-08-22T15:30:46.755Z
+Amelia Test,F,24,Good Health,No,,17,baseline/baseline4_pink.mp4,emotion/v14_fear_silenthill.mp4,anxiety;fear,7,2,4,3,2,2026-08-22T15:30:46.755Z,2026-08-22T15:33:00.236Z
+Amelia Test,F,24,Good Health,No,,18,baseline/baseline3_yellow.mp4,emotion/v15_sadness_gangsofnewyork.mp4,sadness,6,3,3,5,3,2026-08-22T15:33:00.236Z,2026-08-22T15:35:25.413Z
